@@ -15,7 +15,7 @@ export default function About() {
 
             <h3>I'm Malaika Rehman</h3>
 
-            <h4>Frontend Web Developer</h4>
+            <h4> Web Developer</h4>
 
             <p>
               I am a Computer Science graduate in information technology from Punjab University

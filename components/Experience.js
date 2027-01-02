@@ -44,6 +44,8 @@ export default function Experience() {
             <li>Learning JavaScript fundamentals.</li>
             <li>Understanding responsive web design.</li>
             <li>Improving problem-solving skills.</li>
+            <li>Collaborating with a team of developers.</li>
+            <li>Gaining practical experience in web development projects.</li>
           </ul>
 
         </div>

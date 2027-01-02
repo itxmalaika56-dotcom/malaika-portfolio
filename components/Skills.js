@@ -29,6 +29,11 @@ const skills = [
     description: "Server-side web development",
     level: "Basic"
   },
+    {
+    name: "Python",
+    description: "Backened development (Django)",
+    level: "Basic"
+  },
   {
     name: "MySQL",
     description: "Database management",

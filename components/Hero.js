@@ -13,7 +13,7 @@ export default function Hero() {
         </h1>
 
         <h2>
-          Frontend Web Developer
+           Web Developer
         </h2>
 
         <p className="hero-description">

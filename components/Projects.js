@@ -2,7 +2,7 @@ const projects = [
   {
     number: "01",
     title: "StyleCart",
-    category: "E-commerce Website",
+    category: "Online Fashion Shopping Website",
     description:
       "My first web development project. I built StyleCart, an online fashion shopping website where users can explore products, add items to cart and enjoy a modern shopping experience.",
     status: "Live Project",
@@ -11,25 +11,14 @@ const projects = [
   },
   {
     number: "02",
-    title: "Project One",
-    category: "Web Development",
-    description: "My first professional web development project.",
-    status: "Coming Soon"
+    title: "Fast Food Restaurant Website",
+    category: "Restaurant Website",
+    description: "A modern restaurant website developed using Python Django, HTML and CSS.It allows visitors to explore the restaurant, menu, services, gallery and contact information.",
+    technology: "Python Django, HTML5, CSS3",
+    status: "Live project",
+    liveLink: "https://fastfood-django.vercel.app/",
+    githubLink: "https://github.com/itxmalaika56-dotcom/fastfood-django"
   },
-  {
-    number: "03",
-    title: "Project Two",
-    category: "Web Application",
-    description: "A modern and responsive web application.",
-    status: "Coming Soon"
-  },
-  {
-    number: "04",
-    title: "Project Three",
-    category: "Next.js Development",
-    description: "An interactive application built with Next.js.",
-    status: "Coming Soon"
-  }
 ];
 
 export default function Projects() {
